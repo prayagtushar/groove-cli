@@ -1,132 +1,178 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>hey-spotify | Voice-First Spotify CLI</title>
-    <meta name="description" content="Control your Spotify playback with your voice directly from the terminal. Hands-free, sleek, and fast.">
-    <link rel="stylesheet" href="style.css">
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;800&family=Outfit:wght@400;700&display=swap" rel="stylesheet">
-</head>
-<body>
-    <nav>
-        <div class="container nav-content">
-            <div class="logo">
-                <span class="logo-dot"></span>
-                hey-spotify
-            </div>
-            <div class="nav-links">
-                <a href="#features">Features</a>
-                <a href="#install">Install</a>
-                <a href="https://github.com/prayagtushar/hey-spotify-cli" class="github-btn" target="_blank">
-                    <svg height="20" width="20" viewBox="0 0 16 16" fill="currentColor"><path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.013 8.013 0 0016 8c0-4.42-3.58-8-8-8z"></path></svg>
-                    GitHub
-                </a>
-            </div>
-        </div>
-    </nav>
+	<head>
+		<meta charset="UTF-8" />
+		<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+		<title>hey-spotify | Voice-Controlled Spotify CLI</title>
+		<meta
+			name="description"
+			content="The ultimate voice-controlled terminal interface for Spotify. Hands-free playback control with a sleek, premium design." />
+		<link rel="stylesheet" href="style.css" />
+		<link rel="preconnect" href="https://fonts.googleapis.com" />
+		<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+		<link
+			href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Outfit:wght@400;600;800&family=JetBrains+Mono:wght@400;500&display=swap"
+			rel="stylesheet" />
+	</head>
+	<body>
+		<div class="glow-overlay"></div>
 
-    <header class="hero container">
-        <div class="hero-text">
-            <h1 class="gradient-text">Music at the speed of sound.</h1>
-            <p>The premium, voice-controlled terminal interface for Spotify. Hands-free playback control with zero friction.</p>
-            
-            <div class="cta-group">
-                <div class="terminal-loader">
-                    <span class="prompt">$</span>
-                    <span class="command">pip install hey-spotify-cli</span>
-                    <button class="copy-btn" id="copyBtn">Copy</button>
-                </div>
-            </div>
-        </div>
-        <div class="hero-visual">
-            <div class="glass-card mockup-container">
-                <img src="assets/mockup.png" alt="hey-spotify CLI Mockup" class="mockup-img">
-            </div>
-        </div>
-    </header>
+		<nav>
+			<div class="container nav-content">
+				<div class="logo">
+					<div class="spotify-circles">
+						<span></span><span></span><span></span>
+					</div>
+					hey-spotify
+				</div>
+				<div class="nav-links">
+					<a href="#features">Features</a>
+					<a href="#install">Install</a>
+					<a
+						href="https://github.com/prayagtushar/hey-spotify-cli"
+						class="github-link"
+						target="_blank">
+						<svg height="20" width="20" viewBox="0 0 16 16" fill="currentColor">
+							<path
+								d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.013 8.013 0 0016 8c0-4.42-3.58-8-8-8z"></path>
+						</svg>
+					</a>
+				</div>
+			</div>
+		</nav>
 
-    <section id="features" class="container">
-        <div class="section-header">
-            <h2 class="subtitle">Experience</h2>
-            <h3 class="title">Fully Autonomous Playback</h3>
-        </div>
-        
-        <div class="features-grid">
-            <div class="feature-card glass-card">
-                <div class="feature-icon mic-icon"></div>
-                <h4>Wake Word Ready</h4>
-                <p>Just say "Hey Spotify" to wake your player. No keyboard required.</p>
-            </div>
-            <div class="feature-card glass-card">
-                <div class="feature-icon voice-icon"></div>
-                <h4>Natural Commands</h4>
-                <p>"Play After Hours by The Weeknd" - it just works.</p>
-            </div>
-            <div class="feature-card glass-card">
-                <div class="feature-icon dev-icon"></div>
-                <h4>Developer First</h4>
-                <p>A sleek, interactive CLI built with Rich for beautiful terminal visuals.</p>
-            </div>
-        </div>
-    </section>
+		<main>
+			<header class="hero container">
+				<div class="hero-inner">
+					<span class="badge">Version 1.0.0 is out!</span>
+					<h1 class="hero-title">
+						Voice-Controlled <br /><span class="text-spotify">Spotify CLI</span>
+					</h1>
+					<p class="hero-subtitle">
+						The ultimate hands-free interface for your favorite tracks. Control
+						playback, skip songs, and adjust volume using just your voice.
+					</p>
 
-    <section id="how-it-works" class="how-it-works">
-        <div class="container">
-            <div class="split-view">
-                <div class="steps-container">
-                    <h2 class="title">How it works</h2>
-                    <div class="step">
-                        <div class="step-num">01</div>
-                        <div class="step-content">
-                            <h4>Initialize</h4>
-                            <p>Launch with <code>hey-spotify</code> and authenticate with your Spotify account once.</p>
-                        </div>
-                    </div>
-                    <div class="step">
-                        <div class="step-num">02</div>
-                        <div class="step-content">
-                            <h4>Wake Up</h4>
-                            <p>Say "Hey Spotify" and watch the CLI pulse as it prepares for your command.</p>
-                        </div>
-                    </div>
-                    <div class="step">
-                        <div class="step-num">03</div>
-                        <div class="step-content">
-                            <h4>Command</h4>
-                            <p>"Play some Lo-Fi music" or "Skip this song". Total control, hands-free.</p>
-                        </div>
-                    </div>
-                </div>
-                <div class="visual-accent">
-                    <div class="blob"></div>
-                </div>
-            </div>
-        </div>
-    </section>
+					<div class="cta-container">
+						<div class="install-bar">
+							<code>pip install hey-spotify-cli</code>
+							<button
+								class="copy-btn"
+								id="copyBtn"
+								aria-label="Copy install command">
+								<span class="btn-text">Copy</span>
+								<span class="btn-success">Copied!</span>
+							</button>
+						</div>
+					</div>
+				</div>
 
-    <footer class="container">
-        <div class="footer-content">
-            <p>&copy; 2026 hey-spotify. Built for the terminal lovers.</p>
-            <div class="footer-links">
-                <a href="https://github.com/prayagtushar/hey-spotify-cli">Documentation</a>
-                <a href="#">License</a>
-            </div>
-        </div>
-    </footer>
+				<div class="hero-visual">
+					<div class="terminal-container">
+						<div class="terminal-header">
+							<div class="terminal-buttons">
+								<span></span><span></span><span></span>
+							</div>
+							<div class="terminal-title">bash — 80x24</div>
+						</div>
+						<div class="terminal-body" id="terminal-body">
+							<div class="line">
+								<span class="t-prompt">$</span> hey-spotify
+							</div>
+							<div class="line t-dim">Initializing engine...</div>
+							<div class="line t-dim">Wake word "hey spotify" active.</div>
+							<div class="line t-spotify">● Listening...</div>
+							<div class="line t-user">"Hey Spotify, play Blinding Lights"</div>
+							<div class="line t-green">✓ Recognition successful</div>
+							<div class="line t-spotify-card">
+								<div class="now-playing">
+									<span class="music-icon">🎵</span>
+									<div class="track-info">
+										<span class="track-name">Blinding Lights</span>
+										<span class="artist-name">The Weeknd</span>
+									</div>
+									<div class="visualizer">
+										<span></span><span></span><span></span><span></span
+										><span></span>
+									</div>
+								</div>
+							</div>
+						</div>
+					</div>
+				</div>
+			</header>
 
-    <script>
-        document.getElementById('copyBtn').addEventListener('click', function() {
-            const command = "pip install hey-spotify-cli";
-            navigator.clipboard.writeText(command).then(() => {
-                this.textContent = "Copied!";
-                setTimeout(() => {
-                    this.textContent = "Copy";
-                }, 2000);
-            });
-        });
-    </script>
-</body>
+			<section id="features" class="container features">
+				<div class="section-header">
+					<h2 class="section-title">Everything you need</h2>
+					<p class="section-description">
+						Built for speed, efficiency, and hands-free control.
+					</p>
+				</div>
+
+				<div class="features-grid">
+					<div class="feature-card">
+						<div class="feature-icon">🎤</div>
+						<h3>Wake Word Ready</h3>
+						<p>
+							Trigger actions with "Hey Spotify" without touching your keyboard.
+						</p>
+					</div>
+					<div class="feature-card">
+						<div class="feature-icon">⚡</div>
+						<h3>Instant Feedback</h3>
+						<p>Experience ultra-low latency recognition and execution.</p>
+					</div>
+					<div class="feature-card">
+						<div class="feature-icon">🎨</div>
+						<h3>Rich Visuals</h3>
+						<p>
+							Beautiful terminal output with color-coded status and progress
+							bars.
+						</p>
+					</div>
+					<div class="feature-card">
+						<div class="feature-icon">🛠️</div>
+						<h3>Customizable</h3>
+						<p>Fine-tune sensitivity, languages, and output themes easily.</p>
+					</div>
+				</div>
+			</section>
+
+			<section class="container showcase">
+				<div class="glass-section">
+					<div class="showcase-content">
+						<h2>Premium Experience</h2>
+						<p>
+							Designed to feel like a native part of the Spotify ecosystem.
+							Minimalist, fast, and powerful.
+						</p>
+						<ul class="feature-list">
+							<li><span>✔</span> Volume Control by percentage</li>
+							<li><span>✔</span> Now Playing status in real-time</li>
+							<li><span>✔</span> Smart track recognition</li>
+							<li><span>✔</span> Cross-platform support</li>
+						</ul>
+					</div>
+				</div>
+			</section>
+		</main>
+
+		<footer class="container">
+			<div class="footer-inner">
+				<div class="footer-left">
+					<div class="logo small">hey-spotify</div>
+					<p>Built for the terminal-obsessed.</p>
+				</div>
+				<div class="footer-right">
+					<a href="https://github.com/prayagtushar/hey-spotify-cli">GitHub</a>
+					<a href="#">Documentation</a>
+					<a href="#">License</a>
+				</div>
+			</div>
+			<div class="footer-bottom">&copy; 2026 hey-spotify cli project.</div>
+		</footer>
+
+		<script src="script.js"></script>
+	</body>
 </html>
