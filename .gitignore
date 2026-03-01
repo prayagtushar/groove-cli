@@ -1,5 +1,13 @@
 .env
-__pycache__
+__pycache__/
 .cache
-.venv
+.venv/
 .DS_Store
+dist/
+build/
+*.egg-info/
+.vscode/
+.idea/
+.pytest_cache/
+.coverage
+htmlcov/

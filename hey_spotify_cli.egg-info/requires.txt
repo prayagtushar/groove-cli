@@ -1,5 +1,0 @@
-spotipy>=2.24.0
-python-dotenv>=1.0.1
-PyAudio>=0.2.14
-SpeechRecognition>=3.10.4
-rich>=13.7.1

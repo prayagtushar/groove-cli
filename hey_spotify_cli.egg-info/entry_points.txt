@@ -1,2 +1,0 @@
-[console_scripts]
-hey-spotify = hey_spotify.__main__:cli
