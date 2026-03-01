@@ -1,35 +1,52 @@
 [build-system]
-requires = ["setuptools>=61.0"]
+requires = ["setuptools>=61.0", "wheel"]
 build-backend = "setuptools.build_meta"
 
 [project]
 name = "hey-spotify-cli"
 version = "1.0.0"
 authors = [
-  { name="Prayag Tushar" },
+  { name="Prayag Tushar", email="prayagtushar@gmail.com" },
 ]
-description = "Voice-controlled CLI to control Spotify playback"
+description = "A premium, voice-controlled terminal interface for Spotify playback."
 readme = "README.md"
 requires-python = ">=3.8"
+keywords = ["spotify", "cli", "voice-control", "voice-command", "hands-free", "music"]
+license = { text = "MIT" }
 classifiers = [
+    "Development Status :: 5 - Production/Stable",
+    "Environment :: Console",
+    "Intended Audience :: End Users/Desktop",
+    "Intended Audience :: Developers",
+    "Topic :: Multimedia :: Sound/Audio :: Players",
     "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.8",
+    "Programming Language :: Python :: 3.9",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
     "License :: OSI Approved :: MIT License",
     "Operating System :: OS Independent",
 ]
 dependencies = [
-    "spotipy>=2.24.0,<3",
-    "python-dotenv>=1.0.1,<2",
-    "PyAudio>=0.2.14,<0.3",
-    "SpeechRecognition>=3.10,<4",
-    "rich>=13.7.1,<14",
+    "spotipy>=2.24.0",
+    "python-dotenv>=1.0.1",
+    "PyAudio>=0.2.14",
+    "SpeechRecognition>=3.10.4",
+    "rich>=13.7.1",
 ]
 
 [project.urls]
 Homepage = "https://github.com/prayagtushar/hey-spotify-cli"
+Documentation = "https://github.com/prayagtushar/hey-spotify-cli#readme"
+Repository = "https://github.com/prayagtushar/hey-spotify-cli.git"
 BugTracker = "https://github.com/prayagtushar/hey-spotify-cli/issues"
 
 [project.scripts]
 hey-spotify = "hey_spotify.__main__:cli"
 
-[tool.setuptools.packages.find]
-include = ["hey_spotify*"]
+[tool.setuptools]
+packages = ["hey_spotify", "hey_spotify.ui"]
+
+[tool.setuptools.package-data]
+hey_spotify = ["py.typed"]
