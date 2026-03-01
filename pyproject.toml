@@ -38,7 +38,7 @@ dependencies = [
 
 [project.urls]
 Homepage = "https://github.com/prayagtushar/hey-spotify-cli"
-Documentation = "https://github.com/prayagtushar/hey-spotify-cli#readme"
+Documentation = "https://prayagtushar.github.io/hey-spotify-cli/"
 Repository = "https://github.com/prayagtushar/hey-spotify-cli.git"
 BugTracker = "https://github.com/prayagtushar/hey-spotify-cli/issues"
 
