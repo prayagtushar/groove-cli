@@ -3,7 +3,7 @@ document.addEventListener('DOMContentLoaded', () => {
 	const copyBtn = document.getElementById('copyBtn');
 	if (copyBtn) {
 		copyBtn.addEventListener('click', () => {
-			const command = 'pip install hey-spotify-cli';
+			const command = 'pip install hey-spotify';
 			navigator.clipboard.writeText(command).then(() => {
 				copyBtn.classList.add('copied');
 				setTimeout(() => {

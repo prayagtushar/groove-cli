@@ -3,7 +3,7 @@ requires = ["setuptools>=61.0", "wheel"]
 build-backend = "setuptools.build_meta"
 
 [project]
-name = "hey-spotify-cli"
+name = "hey-spotify"
 version = "1.0.0"
 authors = [
   { name="Prayag Tushar", email="prayagtushar@gmail.com" },
@@ -37,10 +37,10 @@ dependencies = [
 ]
 
 [project.urls]
-Homepage = "https://github.com/prayagtushar/hey-spotify-cli"
-Documentation = "https://prayagtushar.github.io/hey-spotify-cli/"
-Repository = "https://github.com/prayagtushar/hey-spotify-cli.git"
-BugTracker = "https://github.com/prayagtushar/hey-spotify-cli/issues"
+Homepage = "https://github.com/prayagtushar/hey-spotify"
+Documentation = "https://prayagtushar.github.io/hey-spotify/"
+Repository = "https://github.com/prayagtushar/hey-spotify.git"
+BugTracker = "https://github.com/prayagtushar/hey-spotify/issues"
 
 [project.scripts]
 hey-spotify = "hey_spotify.__main__:cli"

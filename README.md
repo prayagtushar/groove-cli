@@ -1,6 +1,6 @@
 # hey-spotify 🎤 🎵
 
-[![PyPI version](https://img.shields.io/pypi/v/hey-spotify-cli.svg)](https://pypi.org/project/hey-spotify-cli/)
+[![PyPI version](https://img.shields.io/pypi/v/hey-spotify.svg)](https://pypi.org/project/hey-spotify/)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
 
 A premium, voice-controlled terminal interface for Spotify playback. Control your music without leaving your terminal or touching your keyboard.
@@ -16,7 +16,7 @@ A premium, voice-controlled terminal interface for Spotify playback. Control you
 Install the package directly via pip:
 
 ```bash
-pip install hey-spotify-cli
+pip install hey-spotify
 ```
 
 *Note: Depending on your OS, you might need to install system dependencies for `PyAudio` (e.g., `portaudio` on macOS or `python3-pyaudio` on Linux).*
